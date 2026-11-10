@@ -94,7 +94,7 @@ def handle_turnstile_exact_replica(sb) -> bool:
                 sb.uc_gui_click_captcha()
                 
                 print(f"[INFO] ⏳ [第 {attempt} 轮] 物理点击完成，等待 5 秒让状态同步...")
-                sb.sleep(5)
+                sb.sleep(15)
             else:
                 print(f"[INFO] 🟢 [第 {attempt} 轮] 当前节点未检测到 CF 拦截框。")
         
